@@ -38,10 +38,10 @@ data_issues:
     true_levels: 3      # how many real categories there are after cleaning
 
 tracking:
-  experiment_name: null
-  best_run_id: null        # the MLflow run id of your v1 model
-  registered_model_name: null
-  champion_version: null
+  experiment_name: "atm_cash_demand_g178"
+  best_run_id: "46855cf358004aee829c17fedb43c0db"        # the MLflow run id of your v1 model
+  registered_model_name: "atm_cash_demand_model"
+  champion_version: "1"
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
