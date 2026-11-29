@@ -1,0 +1,15 @@
+.git/
+.gitignore
+.dvc/
+.dvcignore
+__pycache__/
+*.pyc
+.venv/
+mlruns/
+mlartifacts/
+tests/
+assets/
+docs/
+reports/
+data/
+*.db
