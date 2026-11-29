@@ -1,0 +1,24 @@
+raw_data:
+  train_path: "data/raw/train.csv"
+  later_path: "data/raw/later.csv"
+  holdout_path: "data/raw/holdout_features.csv"
+
+cleaning:
+  unit_mixup_area: "Market"
+  unit_mixup_col: "distance_to_market_km"
+  unit_mixup_factor: 1000.0
+  target_typo_threshold: 2000.0
+  target_typo_col: "withdrawal_thousand_rs"
+  target_typo_divisor: 10.0
+  clean_atm_types:
+    - "mall"
+    - "standalone"
+    - "bank_branch"
+
+training:
+  target_col: "withdrawal_thousand_rs"
+  test_size: 0.2
+  random_state: 42
+  experiment_name: "atm_cash_demand_g178"
+  registered_model_name: "atm_cash_demand_model"
+  model_save_path: "models/model.joblib"

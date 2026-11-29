@@ -6,6 +6,8 @@ __pycache__/
 
 # mlflow artifacts
 mlruns/
+mlartifacts/
+!mlflow.db
 
 # OS files
 Thumbs.db
